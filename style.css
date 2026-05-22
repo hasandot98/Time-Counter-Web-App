@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.counter-container {
+    background-color: #1e293b;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 400px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 24px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.display {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3.5rem;
+    font-weight: bold;
+    background-color: #020617;
+    padding: 20px 10px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    color: #38bdf8;
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.display .ms {
+    font-size: 2rem;
+    color: #0284c7;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    flex: 1;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #fff;
+}
+
+#startBtn {
+    background-color: #10b981;
+}
+
+#startBtn:hover:not(:disabled) {
+    background-color: #059669;
+}
+
+#pauseBtn {
+    background-color: #f59e0b;
+}
+
+#pauseBtn:hover:not(:disabled) {
+    background-color: #d97706;
+}
+
+#resetBtn {
+    background-color: #ef4444;
+}
+
+#resetBtn:hover:not(:disabled) {
+    background-color: #dc2626;
+}
+
+/* Disabled styling state across buttons */
+button:disabled {
+    background-color: #475569 !important;
+    color: #94a3b8;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
